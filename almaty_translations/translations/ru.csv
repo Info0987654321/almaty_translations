@@ -8325,3 +8325,49 @@ Won Opportunity (Last 1 Month),Выигранные сделки (За посл�
 7210 - Administrative Expenses,7210 - Административные расходы
 7420 - Loss on Disposal of Assets,7420 - Расходы от выбытия активов
 7470 - Other Expenses (Round Off and FX Loss),7470 - Прочие расходы (округление и курсовая разница)
+ICU Station Monitor,Монитор отделения реанимации (ОАРИТ)
+Occupied beds,Занято коек
+Active beds only,Только занятые койки
+New ICU Sheet,Новый лист ОАРИТ
+Refresh,Обновить
+Bed / Ward,Койка / Палата
+ICU Sheet,Лист ОАРИТ
+Respiration,Дыхание
+ALARM,ТРЕВОГА
+MV,ИВЛ
+Spont.,Спонт.
+All Beds,Все койки
+Sheet,Лист
+Fluid Balance,Гидробаланс
+BP Systolic (mmHg),АД систол. (мм рт.ст.)
+BP Diastolic (mmHg),АД диастол. (мм рт.ст.)
+Temperature (°C),Температура (°C)
+Intake (ml),Введено жидкости (мл)
+Output (ml),Выделено / диурез (мл)
+Nursing Notes,Примечания медсестры
+ICU Beds,Койки ОАРИТ
+ICU-monitor,Монитор ОАРИТ
+ICU Beds,Койки ОАРИТ
+ICU-monitor,Монитор ОАРИТ
+Back,Назад
+Anesthesia,Анестезия
+Open Form,Открыть карту
+Drugs / Events,Препараты / События
+Progress Notes List,Дневниковые записи (по дате и времени)
+Date & Time,Дата и время
+Exam Type,Тип осмотра
+Physician,Врач-реаниматолог
+Clinical Note & Orders,Состояние и назначения
+Apply Medication Template,Применить шаблон назначений
+Outpatient Care,Амбулаторный прием
+Diagnostics & Procedures,Диагностика и процедуры
+Gynecology Department,Отделение гинекологии
+Neurology Department,Отделение неврологии
+Urology Department,Отделение урологии
+Therapy Department,Отделение терапии
+Vascular Surgery,Сосудистая хирургия
+Diagnostic Imaging,Отделение лучевой диагностики
+Ultrasound Diagnostics,Отделение УЗИ исследования
+Endoscopy Department,Отделение эндоскопии
+Functional Diagnostics,Отделение функциональной диагностики
+Post-Anesthesia Care Unit (PACU),Палата пробуждения
